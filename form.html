@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Заявка — Чемоданчик</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Nunito:wght@400;700&display=swap">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header id="top_of_page">
+            <div class="logo">
+                <h1>Чемоданчик</h1>
+                <p>путешествия на выходные</p>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./tips.html">Советы</a></li>
+                <li><a href="./cities.html">Города</a></li>
+                <li><a class="active" href="./form.html">Заявка</a></li>
+                <li><a href="./program.html">Обо мне</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h2>Заявка на поездку</h2>
+            <p>Заполните форму, и мы соберём для вас маршрут.</p>
+
+            <form action="https://www.bing.com/search" target="_blank">
+                <!-- бингу нужен q, а все наши поля он покажет в адресной строке -->
+                <input type="hidden" name="q" value="chemodanchik trip">
+
+                <label>Ваше имя
+                    <input type="text" name="traveler_name" value="Софья">
+                </label>
+
+                <label>Город
+                    <input type="text" name="city" value="Казань">
+                </label>
+
+                <label>Сколько человек едет
+                    <input type="number" name="travelers" value="2" min="1" max="10">
+                </label>
+
+                <label>Сколько дней
+                    <input type="number" name="days" value="2" min="1" max="7">
+                </label>
+
+                <p>Как поедем</p>
+                <div class="radio-group">
+                    <label><input type="radio" name="transport" value="train" checked> Поезд</label>
+                    <label><input type="radio" name="transport" value="plane"> Самолёт</label>
+                    <label><input type="radio" name="transport" value="car"> Машина</label>
+                </div>
+
+                <button type="submit">Отправить заявку</button>
+            </form>
+        </main>
+
+        <footer>
+            <p>Чемоданчик, 2026. Маленький сайт о больших впечатлениях.</p>
+        </footer>
+
+    </div>
+</body>
+
+</html>

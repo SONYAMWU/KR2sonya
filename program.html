@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Обо мне — Чемоданчик</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Nunito:wght@400;700&display=swap">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header id="top_of_page">
+            <div class="logo">
+                <h1>Чемоданчик</h1>
+                <p>путешествия на выходные</p>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./tips.html">Советы</a></li>
+                <li><a href="./cities.html">Города</a></li>
+                <li><a href="./form.html">Заявка</a></li>
+                <li><a class="active" href="./program.html">Обо мне</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h2>Я и моя образовательная программа</h2>
+
+            <div class="page-links">
+                <a href="#section_1">Раздел 1. О программе</a>
+                <a href="#section_2">Раздел 2. Люди программы</a>
+            </div>
+
+            <section id="section_1">
+                <h2 id="program-title"></h2>
+                <p id="program-description"></p>
+                <p>
+                    <a id="program-link" href="#" target="_blank">Сайт программы</a>
+                </p>
+                <a class="to-top" href="#top_of_page">к началу страницы</a>
+            </section>
+
+            <section id="section_2">
+                <h2>Люди программы</h2>
+                <div class="cards" id="people-list"></div>
+                <a class="to-top" href="#top_of_page">к началу страницы</a>
+            </section>
+        </main>
+
+        <footer>
+            <p>Чемоданчик, 2026. Маленький сайт о больших впечатлениях.</p>
+        </footer>
+
+    </div>
+
+    <script src="./js/program.js"></script>
+</body>
+
+</html>

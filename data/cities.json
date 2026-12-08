@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "Казань",
+    "description": "Кремль, мечеть Кул-Шариф и чак-чак к чаю",
+    "days": 3,
+    "budget": 18000,
+    "img": "./images/kazan.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Суздаль",
+    "description": "Тихие улочки, монастыри и деревянные домики",
+    "days": 2,
+    "budget": 12000,
+    "img": "./images/suzdal.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Калининград",
+    "description": "Рыбная деревня, Кафедральный собор и море рядом",
+    "days": 4,
+    "budget": 25000,
+    "img": "./images/kaliningrad.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Псков",
+    "description": "Кремль над рекой Великой и древние храмы",
+    "days": 2,
+    "budget": 11000,
+    "img": "./images/pskov.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Великий Новгород",
+    "description": "Детинец, Волхов и памятник Тысячелетию России",
+    "days": 2,
+    "budget": 10000,
+    "img": "./images/novgorod.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Ярославль",
+    "description": "Набережная Волги и церковь Ильи Пророка",
+    "days": 2,
+    "budget": 12000,
+    "img": "./images/yaroslavl.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Нижний Новгород",
+    "description": "Чкаловская лестница и закаты над Волгой",
+    "days": 3,
+    "budget": 15000,
+    "img": "./images/nizhny.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Выборг",
+    "description": "Средневековый замок и улочки как в Европе",
+    "days": 2,
+    "budget": 9000,
+    "img": "./images/vyborg.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Коломна",
+    "description": "Кремль, пастила и купеческие улицы",
+    "days": 1,
+    "budget": 5000,
+    "img": "./images/kolomna.jpg"
+  }
+]

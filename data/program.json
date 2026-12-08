@@ -1,0 +1,30 @@
+{
+  "program": {
+    "title": "Экономика",
+    "description": "Бакалавриат НИУ ВШЭ в Москве. Серьёзная фундаментальная подготовка в области современной экономической теории, математики, технологий обработки информации, статистики, эконометрики, иностранных языков сочетается с глубоким изучением прикладных дисциплин и активной научно-практической работой студентов.",
+    "url": "https://www.hse.ru/ba/economics/"
+  },
+  "student": {
+    "name": "Вовненко Софья Викторовна",
+    "email": "svvovnenko@edu.hse.ru",
+    "photo": "./images/student.jpg",
+    "kr1": "https://sonyamwu.github.io/kopeyka/",
+    "kr2": "https://sonyamwu.github.io/-2_-/"
+  },
+  "people": [
+    {
+      "role": "Академический руководитель",
+      "name": "Рожкова Ксения Викторовна",
+      "email": "krozhkova@hse.ru",
+      "photo": "./images/head.jpg",
+      "page": "https://www.hse.ru/org/persons/160993152"
+    },
+    {
+      "role": "Менеджер программы",
+      "name": "Макарова Галина Викторовна",
+      "email": "gmakarova@hse.ru",
+      "photo": "./images/manager.jpg",
+      "page": "https://www.hse.ru/org/persons/222819000"
+    }
+  ]
+}
